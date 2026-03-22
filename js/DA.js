@@ -330,7 +330,7 @@ function optim_GreddyDA(charStatus, points){
     }
 
     set = new Set()
-    dfs(charStatus, points)
+    dfsDA(charStatus, points)
     max_v = 0
     point_used = points - max_left
     charStatus = max_status.clone()
